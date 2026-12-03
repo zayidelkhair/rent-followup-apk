@@ -1,4 +1,4 @@
-# Rent Follow-Up AI — Android APK (v1.0.1)
+# Rent Follow-Up AI — Android APK (v1.0.2)
 
 Direct download for testing on Android (minSdk 26 / Android 8.0+):
 
@@ -6,7 +6,7 @@ Direct download for testing on Android (minSdk 26 / Android 8.0+):
 - **Raw APK File:** https://github.com/zayidelkhair/rent-followup-apk/raw/main/RentFollowUpAI.apk
 - **Backend Web App:** https://rent-followup-ai.vercel.app
 
-## What's New in v1.0.1
-- **Strict Read-Only Sync & Auto-Clear:** Reads live data from the official portal without modifying it; automatically detects newly vacant/cancelled rooms (`خالي`) or tenant changes and clears stale local follow-up notes/alarms.
-- **Responsive Mobile Layout:** Fluid KPI pills, safe-area insets, overflow-safe cards, and clean touch targets across small phones and tablets.
-- **Smart Sorting & Section Walkthrough:** Sort ascending/descending by nearest due/promise date, due day, room number, or remaining balance; filter by section (`A` / `B` / `C`) and quick day chips (`1`, `2`, `3`, `5`, `7`), then step room-by-room with the guided walkthrough bar (`السابق` / `التالي` / focus mode).
+## What's New in v1.0.2
+- **Android 15+ Edge-to-Edge Safe Layout:** Applied native `WindowInsets` (`systemBars`, `displayCutout`, and `ime`) padding + `adjustResize` so the bottom content, cards, and modal buttons never fall behind the Android Back/Home/Recents bar or keyboard.
+- **Unified Focus Queue (`🎯 المطلوب`) & Zero Vertical Bloat:** Replaced duplicate KPI/tab bars with a single compact mental model (`🎯 للمتابعة` combining overdue + today + upcoming `0/1/3/5/7` days, plus 1-tap `🔴 متأخر / 🟠 اليوم / 🟡 قادم` sub-chips and 1-tap `⬆️/⬇️` direction flip).
+- **Pure Calendar & Reconciliation Logic:** Real calendar date differences, automatic escalation of expired promises, service room separation (`C-Kitchen`), and read-only auto-clear when a room becomes vacant or changes tenant.
